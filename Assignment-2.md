@@ -16,7 +16,11 @@ iii) UML
 
 ![UML](https://github.com/yeepheng96/244827-STIW3054-A181-A2/blob/master/asg2%20uml.png)
 
-B) In this assignment, I used 4 .jar files:
+B) Presentation (Youtube)
+
+[My YouTube Presentation Video (Link Here)](https://www.youtube.com/watch?v=8He9l0UoJms&feature=youtu.be&hd=1)
+
+C) In this assignment, I used 4 .jar files:
 
 i)   [Apache POI ooxml 4.0.0](https://mvnrepository.com/artifact/org.apache.poi/poi-ooxml/4.0.0)
 
@@ -26,7 +30,7 @@ iii) [IText 7 Kernel 7.1.3](https://mvnrepository.com/artifact/com.itextpdf/kern
 
 iv)  [IText Core 5.5.11](https://mvnrepository.com/artifact/com.itextpdf/itextpdf/5.5.11)
 
-C) References
+D) References
 
 i)    [About POI Jars Version Explanation (Stackoverflow)](https://stackoverflow.com/questions/30183250/noclassdeffounderror-unsupportedfileformatexception-while-working-with-excel-sh)
 
@@ -45,7 +49,3 @@ vii)  [Create PDF Document with iTextPDF Java (YouTube)](https://www.youtube.com
 viii) [Java - How to read excel file using Apache POI (YouTube)](https://www.youtube.com/watch?v=go3SsnvSpOo)
 
 ix)   [How to create pdf in java using itext (YouTube)](https://www.youtube.com/watch?v=_Sy4D1aAzrU)
-
-D) Presentation (Youtube)
-
-[My YouTube Presentation Video (Link Here)](https://www.youtube.com/watch?v=8He9l0UoJms&feature=youtu.be&hd=1)
